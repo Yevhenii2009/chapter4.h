@@ -85,9 +85,8 @@ void Chapter4::ex4_18() {
 void Chapter4::ex4_19() {
     cout << "Ex 4.19: pointer conditions analysis." << endl;
 }
-
 void Chapter4::ex4_20() {
-    cout << "Ex 4.20: iter++->size() works, ++iter->size() doesn't." << endl;
+    cout << "Ex 4.21: iter++->size() works, ++iter->size() doesn't." << endl;
 }
 
 void Chapter4::runSolvedExercises() {
